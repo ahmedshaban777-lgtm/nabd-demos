@@ -71,6 +71,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px c
 .nav-cta{background:var(--ink);color:var(--cream);padding:10px 22px;border-radius:99px;font-weight:700;font-size:15px;transition:background .25s,transform .25s}
 .nav-cta:hover{background:var(--orange);transform:translateY(-2px)}
 
+
 /* ===== HERO ===== */
 .hero{padding:clamp(24px,5vh,54px) clamp(18px,4vw,56px) 0;text-align:center;position:relative}
 .hero .shape{position:absolute;pointer-events:none;z-index:2}
@@ -435,6 +436,25 @@ html:not([data-theme="dark"]) .hero-bg path:nth-of-type(4){stroke:rgba(255,110,1
   .door{height:auto;padding:20px 0 0}
   .door-mascot{height:auto;width:100%;max-width:420px;margin:0 auto}
   .door-star{top:14px;left:16px;font-size:20px}
+}
+
+/* mobile nav */
+@media(max-width:560px){
+nav{padding:14px 16px;gap:8px}
+.nav-brand{font-size:19px;flex:0 0 auto;white-space:nowrap}
+.nav-side{gap:8px;min-width:0}
+.nav-svc{font-size:12.5px;white-space:nowrap;flex:0 0 auto}
+.nav-cta{padding:7px 12px;font-size:12.5px;line-height:1;white-space:nowrap;flex:0 0 auto}
+#themeToggle{width:32px;height:32px;box-shadow:2px 2px 0 var(--shadow)}
+#themeToggle svg{width:15px;height:15px}
+}
+@media(max-width:380px){
+nav{padding:12px 12px;gap:6px}
+.nav-brand{font-size:17px}
+.nav-side{gap:6px}
+.nav-svc{font-size:11.5px}
+.nav-cta{padding:6px 10px;font-size:11.5px}
+#themeToggle{width:28px;height:28px}
 }
 </style>
 <style>
@@ -1049,4 +1069,4 @@ toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 </script>
 
 </body>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </html>
+  </html>
