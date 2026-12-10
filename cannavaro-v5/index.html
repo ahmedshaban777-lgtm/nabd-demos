@@ -422,21 +422,21 @@ html:not([data-theme="dark"]) .hero-bg path:nth-of-type(4){stroke:rgba(255,110,1
 
 /* ---- door: mascot breaking out of the card, links to the works page ---- */
 .door{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
-  min-height:520px;border-radius:26px;overflow:visible;
+  min-height:480px;border-radius:26px;overflow:visible;
   background:radial-gradient(120% 140% at 78% 0%,rgba(255,77,0,.26),#0b0b10 62%),radial-gradient(70% 55% at 50% 108%,rgba(255,77,0,.22),transparent 70%),#0b0b10;
   border:2.5px solid var(--line);box-shadow:9px 9px 0 var(--shadow);cursor:pointer;
-  margin-top:235px;margin-bottom:38px;padding:0 16px 26px;text-decoration:none;
+  margin-top:215px;margin-bottom:38px;padding:0 16px 26px;text-decoration:none;
   transition:transform .18s ease,box-shadow .18s ease}
 .door:hover{transform:translateY(-3px);box-shadow:12px 12px 0 var(--shadow)}
-.door-mascot{position:relative;z-index:1;height:660px;width:auto;max-width:100%;margin-top:-230px;
+.door-mascot{position:relative;z-index:1;height:575px;width:auto;max-width:100%;margin-top:-200px;margin-bottom:34px;
   filter:drop-shadow(0 22px 34px rgba(0,0,0,.55));transition:transform .22s ease}
 .door:hover .door-mascot{transform:translateY(-6px)}
 .door-cta{position:relative;z-index:1;display:block;max-width:min(100%,940px);text-align:center;
   font-size:clamp(15px,1.7vw,19px);font-weight:800;line-height:1.65;color:var(--text);transition:color .2s ease}
 .door:hover .door-cta{color:var(--orange)}
 @media(max-width:760px){
-  .door{min-height:auto;margin-top:150px;padding:0 10px 22px;border-radius:20px}
-  .door-mascot{height:auto;width:100%;max-width:312px;margin-top:-130px}
+  .door{min-height:auto;margin-top:130px;padding:0 10px 20px;border-radius:20px}
+  .door-mascot{height:auto;width:100%;max-width:268px;margin-top:-112px;margin-bottom:30px}
 }
 
 /* mobile nav */
@@ -1070,4 +1070,4 @@ toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 </script>
 
 </body>
-  </html>
+      </html>
