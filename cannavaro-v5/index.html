@@ -494,6 +494,9 @@ html[data-theme="dark"] .wcell .swm-wrap svg{filter:var(--mono)}
 @media(min-width:760px){
   .scene{height:174px}
 }
+html[data-theme="dark"] .wcell img.b-ot,html[data-theme="dark"] .wcell img.b-kw{filter:grayscale(1) brightness(2.7)}
+.wcell img.b-ot,.wcell img.b-kw{max-height:74px;max-width:58%}
+@media(min-width:760px){.wcell img.b-ot,.wcell img.b-kw{max-height:96px;max-width:46%}}
 </style>
 <style>
 /* ===== WORK ===== */
@@ -696,9 +699,9 @@ const BRANDS=[
  {name:'ميرور ستور',img:'https://ahmedshaban777-lgtm.github.io/cannavaro-media/concept-a-brands-preview/brands/mirror-store-mark.png',cls:'b-ms',cat:'تسويق وسيو وإعلانات'},
  {name:'ميرور وورلد',img:'https://ahmedshaban777-lgtm.github.io/cannavaro-media/concept-a-brands-preview/brands/mirror-world.png',cls:'b-mw',cat:'تسويق وسيو وإعلانات'},
  {name:'بيرفورمانس بيك',img:'https://ahmedshaban777-lgtm.github.io/cannavaro-media/concept-a-brands-preview/brands/performance-peak-dark.png',cls:'b-pp',alt:'https://ahmedshaban777-lgtm.github.io/cannavaro-media/concept-a-brands-preview/brands/performance-peak-white.png',cat:'تسويق وسيو وإعلانات'},
- {name:'أورانج ترافيل',text:'أورانج ترافيل',cat:'تعليق صوتي'},
+ {name:'أورانج ترافيل',img:'https://ahmedshaban777-lgtm.github.io/cannavaro-media/concept-a-brands-preview/brands/orange-travel.png',cls:'b-ot',cat:'تعليق صوتي'},
  {name:'السيف الذهبي',mark:'https://ahmedshaban777-lgtm.github.io/cannavaro-media/concept-a-brands-preview/brands/saif-mark.svg',cat:'تعليق صوتي'},
- {name:'كوكب أطفالي',text:'كوكب أطفالي',cat:'تعليق صوتي'},
+ {name:'كوكب أطفالي',img:'https://ahmedshaban777-lgtm.github.io/cannavaro-media/concept-a-brands-preview/brands/kawkab.png',cls:'b-kw',cat:'تعليق صوتي'},
  {name:'ونس',wanas:true,cat:'تعليق صوتي'}
 ];
 (function(){
@@ -1111,4 +1114,4 @@ toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 </script>
 
 </body>
-                                                          </html>
+  </html>
