@@ -482,6 +482,13 @@ html[data-theme="dark"] .wcell.dual>img.alt{filter:grayscale(1) brightness(1.85)
 html[data-theme="dark"] .wcell .swm-wrap svg{filter:var(--mono)}
 .wcell img{opacity:.7}
 .wcell.is-front img{opacity:1}
+/* الوضع الغامق: اللوجوهات في الخلايا الجانبية لازم تفضل واضحة */
+html[data-theme="dark"] .wcell:not(.is-front) img{opacity:.9}
+html[data-theme="dark"] .wcell:not(.is-front) .swm-wrap{opacity:.92}
+html[data-theme="dark"] .wcell .wnas-svg{color:#F4EFE6}
+html[data-theme="dark"] .wcell:not(.is-front) .wnas-svg{opacity:.95;filter:brightness(1.12)}
+html[data-theme="dark"] .wcell img.b-ms{filter:var(--mono) drop-shadow(0 0 1px rgba(244,239,230,.5))}
+html[data-theme="dark"] .wcell.is-front .wnas-svg{filter:brightness(1.05)}
 @media(max-width:759px){
   .scene{height:152px;perspective:980px}
   .ring{width:200px;height:86px;margin-left:-100px;margin-top:-43px;--r:206px}
